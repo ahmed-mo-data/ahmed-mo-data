@@ -26,7 +26,7 @@ CS graduate. I clean and organise messy data, write small automation scripts, an
 ## Repos
 
 - [excel-tools](https://github.com/walaa-mo0/excel-tools) - clean a messy spreadsheet and produce a summary.
-- [landing-page-starter](https://github.com/walaa-mo0/landing-page-starter) - a small responsive landing page.
+- [landing-page-starter](https://github.com/walaa-mo0/landing-page-starter) - a small responsive landing page, live demo: https://walaa-mo0.github.io/landing-page-starter/
 - [pdf-to-office](https://github.com/walaa-mo0/pdf-to-office) - PDF to Word or Excel, tables included.
 
 ## Find me
