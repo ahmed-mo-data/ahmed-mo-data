@@ -1,7 +1,3 @@
-# Ahmed Elrashidy
-
-أحمد مصطفى عبدالغني أحمد الرشيدي — Ahmed Mostafa Abdelghany Ahmed Elrashidy
-
 CS graduate. I clean and organise messy data, write small automation scripts, and build simple landing pages.
 
 خريج علوم حاسب (بكالوريوس حاسبات ومعلومات، تخصص تكنولوجيا المعلومات). أنظّم وأحلّل بيانات Excel، أكتب سكربتات صغيرة توفّر وقت المهام المتكررة، وأبني صفحات هبوط بسيطة وسريعة.
